@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN5</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f5f0;
+            color: #333;
+        }
+
+        .hero {
+            height: 60vh;
+            background: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4") center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.5);
+            height: 100%;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            max-width: 600px;
+        }
+
+        .services {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .service-card {
+            background: #fff;
+            width: 220px;
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        .service-card h3 {
+            font-size: 14px;
+            padding: 12px;
+        }
+
+        .booking {
+            background: #8b0000;
+            color: #fff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .booking h2 {
+            margin-bottom: 25px;
+        }
+
+        .booking-form {
+            max-width: 700px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .booking-form input {
+            padding: 10px;
+            border-radius: 6px;
+            border: none;
+            width: 200px;
+        }
+
+        .booking-form button {
+            padding: 12px 30px;
+            border-radius: 20px;
+            border: none;
+            background: #fff;
+            color: #8b0000;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .booking-form button:hover {
+            background: #f1f1f1;
+        }
+
+        footer {
+            background: #1f1f1f;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-overlay">
+            <img src="./img/Section.png" alt="ảnh minh họa">
+            <h1>Đặt Bàn Tại Le Bella Époque</h1>
+            <p>Trải nghiệm không gian Fine Dining sang trọng và dịch vụ hoàn hảo</p>
+        </div>
+    </header>
+    <main>
+        <section class="services">
+            <div class="service-card">
+                <img src="./img/Luxury Dining Room.png">
+                <h3>Không Gian Chính</h3>
+            </div>
+            <div class="service-card">
+                <img src="./img/Elegant Table.png">
+                <h3>Bàn Tiệc Tinh Tế</h3>
+            </div>
+            <div class="service-card">
+                <img src="./img/Gourmet Plating.png">
+                <h3>Món Ăn Nghệ Thuật</h3>
+            </div>
+            <div class="service-card">
+                <img src="./img/Fine Dining Dish.png">
+                <h3>Món Chính Cao Cấp</h3>
+            </div>
+            <div class="service-card">
+                <img src="./img/Romantic Dinner.png">
+                <h3>Bàn Ăn Lãng Mạn</h3>
+            </div>
+            <div class="service-card">
+                <img src="./img/Open Kitchen.png">
+                <h3>Bếp Mở Hiện Đại</h3>
+            </div>
+            <div class="service-card">
+                <img src="./img/Gourmet Dessert.png">
+                <h3>Món Tráng Miệng Tinh Tế</h3>
+            </div>
+        </section>
+    </main>
+    <section class="booking">
+        <h2>Đặt Bàn Ngay Hôm Nay</h2>
+    </section>
+    <form class="booking-form">
+        <input type="text" placeholder="Họ và tên" />
+        <input type="email" placeholder="Email" />
+        <input type="date" />
+        <input type="time" />
+        <input type="number" placeholder="Số lượng khách" />
+        <button type="submit">Gửi Yêu Cầu Đặt Bàn</button>
+    </form>
+    </section>
+    <footer>
+        <p>© 2026 La Belle Epoque - Fine Dining Restaurant</p>
+    </footer>
+</body>
+
+</html>

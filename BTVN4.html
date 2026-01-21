@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN4</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #faf7f2;
+            color: #333;
+        }
+
+        header {
+            background: #1f1f1f;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        nav a {
+            color: #ddd;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .featured {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+
+        .featured-card {
+            background: #fff;
+            width: 360px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .featured-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .featured-card .content {
+            padding: 20px;
+        }
+
+        .featured-card h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .featured-card p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .featured-card a {
+            text-decoration: none;
+            color: #c18f3f;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .posts {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .post-item {
+            background: #fff;
+            padding: 15px 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s ease;
+        }
+
+        .post-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .post-item h4 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .post-item p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        footer {
+            background: #1f1f1f;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Gourmet Insights</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Posts</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main class="container">
+        <h2 class="section-title">Bài Viết Nổi Bật</h2>
+        <div class="featured">
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="ảnh minh họa" />
+                <div class="content">
+                    <h3>Nghệ Thuật Plating Trong Fine Dining</h3>
+                    <p>
+                        Khám phá cách các đầu bếp cao cấp biến món ăn thành tác phẩm nghệ
+                        thuật.
+                    </p>
+                    <a href="#">Đọc thêm →</a>
+                </div>
+            </div>
+        </div>
+        <h2 class="section-title">Các Bài Viết Khác</h2>
+        <div class="posts">
+            <div class="post-item">
+                <h4>Bí Quyết Chọn Nguyên Liệu Cao Cấp</h4>
+                <p>Từ nguồn hải sản đến thịt nhập khẩu chuẩn Fine Dining.</p>
+            </div>
+
+            <div class="post-item">
+                <h4>Xu Hướng Ẩm Thực 2025</h4>
+                <p>Sự lên ngôi của trải nghiệm ẩm thực bền vững.</p>
+            </div>
+
+            <div class="post-item">
+                <h4>Hành Trình Của Một Đầu Bếp Michelin</h4>
+                <p>Câu chuyện phía sau những ngôi sao danh giá.</p>
+            </div>
+        </div>
+    </main>
+    <footer>© 2026 Gourmet Insights. All rights reserved.</footer>
+</body>
+
+</html>
